@@ -2,6 +2,7 @@ git clone https://github.com/Chandan-tiwari/DocManager-UDS3
 
 cd Docmanager
 
+-----PATH 1----------------------
 uv init --python 3.14.3
 
 uv sync --python 3.14.3
@@ -17,3 +18,22 @@ uv add --no-cache "PyMuPDF==1.27.2.2"
 uv add "pillow==12.1.1"
 
 uv add "python-dotenv==1.2.2"
+
+
+--------PATH-2--------------------------
+
+uv pin python 3.14.3
+
+uv init
+
+uv sync
+
+uv add -r requirement.txt
+
+------PATH 3-------
+
+uv venv --python 3.14.3
+
+source .venv/bin/activate
+
+uv pip install -r requirement.txt
